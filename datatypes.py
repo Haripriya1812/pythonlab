@@ -1,0 +1,12 @@
+a=10
+b='A' 
+c=10.5
+d="python"
+print("integer:",a)
+print("character:",b)
+print("float:",c)
+print("string:",d)
+print(type(a))
+print(type(b))
+print(type(c))
+print(type(d))
